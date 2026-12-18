@@ -1,0 +1,14 @@
+# DOP-021: the image contains no .env, test code, or VCS metadata.
+.env
+.env.*
+.git
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.mypy_cache
+.ruff_cache
+.coverage
+.coverage.*
+htmlcov
+tests
